@@ -1,0 +1,9 @@
+<section class="container">
+    <h1>Nuestros servicios</h1>
+    <hr>
+
+    @for(trabajo of arrayTrabajos; track trabajo.id) {
+        <app-work-card [miTrabajo]="trabajo"></app-work-card>
+    }
+
+</section>
