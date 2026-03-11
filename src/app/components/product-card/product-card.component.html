@@ -1,0 +1,6 @@
+<div class="card p-2 text-center">
+    <h3>{{miProducto()?.title}}</h3>
+    <hr>
+    <p>{{miProducto()?.price}} €</p>
+    <button class="btn-sm btn btn-danger" [routerLink]="['/producto', miProducto()?.id]">Ver detalles</button>
+</div>
