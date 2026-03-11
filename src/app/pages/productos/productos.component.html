@@ -1,1 +1,14 @@
-<p>productos works!</p>
+<section class="container">
+    <h1>Productos</h1>
+    <hr>
+
+    <div class="row">
+        @for(producto of misProductos(); track producto.id) {
+            <article class="col-12 col-md-6 col-lg-4 col-xl-3">
+                <app-product-card [miProducto]="producto"></app-product-card>
+            </article>
+        }
+
+    </div>
+
+</section>

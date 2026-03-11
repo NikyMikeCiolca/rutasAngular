@@ -1,0 +1,18 @@
+<div class="container">
+    <h2>{{producto?.title}}</h2>
+    <hr>
+
+    <p>Precio: {{producto?.price}}</p>
+    <p>Cantidad: {{producto?.quantity}}</p>
+    <ul>
+        <li>{{producto?.origen?.city}}</li>
+        <li>{{producto?.origen?.country}}</li>
+        <li>{{producto?.origen?.cp}}</li>
+    </ul>
+    <p>{{producto?.description?.text}}</p>
+
+    <hr>
+
+    <button [routerLink]="['/productos']" class="btn btn-danger">Listado de productos</button>
+
+</div>
